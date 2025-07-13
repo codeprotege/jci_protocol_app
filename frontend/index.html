@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seating Arrangement System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Seating Arrangement System</h1>
+        <div class="input-area">
+            <h2>Attendee List</h2>
+            <div class="input-option">
+                <label for="file-upload">Upload a file (CSV or JSON):</label>
+                <input type="file" id="file-upload" accept=".csv,.json">
+            </div>
+            <div class="input-option">
+                <label for="manual-input">Or manually enter data:</label>
+                <textarea id="manual-input" rows="10" placeholder="Enter attendee data here..."></textarea>
+            </div>
+            <button id="arrange-button">Arrange Seating</button>
+        </div>
+        <div class="seating-area">
+            <h2>Seating Arrangement</h2>
+            <div id="seating-display" class="seating-grid">
+                <!-- Seating blocks will be generated here -->
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
